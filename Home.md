@@ -2,7 +2,7 @@
 ---
 A n-th indexed DBF reader
 
-
+A small example:
 ```js
 var Dbf = require("idbf").Dbf;
 var dbf = new Dbf("questions.dbf");
@@ -27,4 +27,7 @@ At moment these are supported datatypes:
 DBF DataType | Observations
 -------------|-------------------------
 C            | Support only ISO-8859-1
-N            | Numeric like text 
+N            | Numeric like text
+
+# References
+* [DBF](Dbf Reference)
