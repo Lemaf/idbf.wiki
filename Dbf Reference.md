@@ -13,15 +13,16 @@
 
 ---
 
-### forEach(iterator)
+### forEach(iterator, done)
 
-* **Function** *iterator* function(err, record, index, next)
+* **Function** *iterator* function(record, index, next)
+  * **Object** *record*
+  * **Number** *index* 0-indexed
+  * **Function** *next* function(error?): call next with or without error
 
- * *err* some error in dbf
- * *record* DBF Record or null when end iteration
- * *index* DBF Index or null when end iteration
- * *next* Function to call next record or null when end iteration
 
+* **Function** *done* function(err?)
+  * **Error** *err*
 ---
 
 ### get(index,  callback)
