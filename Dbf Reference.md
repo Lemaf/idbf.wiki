@@ -24,7 +24,7 @@
 * **Function** *done* function(err?)
   * **Error** *err*
 
-* .
+
 ---
 
 ### get(index,  callback)
